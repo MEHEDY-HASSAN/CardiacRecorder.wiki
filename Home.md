@@ -1,6 +1,6 @@
 # **Welcome to the CardiacRecorder wiki!**
 
-# Team Members
+## Team Members
 
 <table role="table">
    <tbody><tr>
