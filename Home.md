@@ -18,4 +18,4 @@
 
 * [Project Problem Description](https://github.com/MEHEDY-HASSAN/CardiacRecorder/wiki/Project-Problem-Description)
 * [Final Product Video Demo](https://github.com/MEHEDY-HASSAN/CardiacRecorder/wiki/Final-Product-Video-Demo)
-
+* [Works Distribution](https://github.com/MEHEDY-HASSAN/CardiacRecorder/wiki/Works-Distribution)
