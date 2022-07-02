@@ -1,1 +1,1 @@
-Welcome to the CardiacRecorder wiki!
+# **Welcome to the CardiacRecorder wiki!**
